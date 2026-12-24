@@ -1,0 +1,2 @@
+# Swynex_VLSI_Task_02
+Swynex _VLSI_Digital_verilog
